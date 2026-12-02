@@ -1,0 +1,9 @@
+.photo-pan-frame[data-zoomed="true"],
+.photo-pan-frame[data-zoomed="true"] * {
+  cursor: grab !important;
+}
+
+.photo-pan-frame[data-dragging="true"],
+.photo-pan-frame[data-dragging="true"] * {
+  cursor: grabbing !important;
+}
