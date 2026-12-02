@@ -10,7 +10,7 @@
 .orbit-photo {
   position: absolute;
   width: clamp(160px, 28vw, 320px);
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 2 / 3;
   border: 2px solid hsl(var(--card));
   background: hsl(var(--card));
   box-shadow: 0 10px 24px hsl(var(--foreground) / 0.12);
@@ -18,11 +18,6 @@
   will-change: transform;
 }
 
-.orbit-photo-image {
-  object-position: 50% 55%;
-  transform: scale(1.12);
-  transform-origin: 50% 55%;
-}
 
 @media (max-width: 767px) {
   .orbit-stage {
