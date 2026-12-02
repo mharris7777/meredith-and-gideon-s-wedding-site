@@ -18,6 +18,12 @@
   will-change: transform;
 }
 
+.orbit-photo-image {
+  object-position: 50% 55%;
+  transform: scale(1.12);
+  transform-origin: 50% 55%;
+}
+
 @media (max-width: 767px) {
   .orbit-stage {
     height: clamp(230px, 52vw, 330px);

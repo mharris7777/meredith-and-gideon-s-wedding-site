@@ -14,8 +14,8 @@ function OrbitPhoto({ photo, slot, rotation, radius, open }: {
   return (
     <motion.div className="orbit-photo" style={{ x, scale, zIndex }}>
       <button type="button" onClick={open} aria-label={`View larger photo: ${photo.alt}`}
-        className="block w-full h-full cursor-zoom-in focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">
-        <img src={photo.src} srcSet={photo.srcSet} sizes="(min-width: 768px) 320px, 32vw" alt={photo.alt} loading="lazy" decoding="async" draggable={false} className="w-full h-full object-cover" />
+        className="block w-full h-full overflow-hidden cursor-zoom-in focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">
+        <img src={photo.src} srcSet={photo.srcSet} sizes="(min-width: 768px) clamp(180px, 31.36vw, 359px), clamp(126px, 35.84vw, 247px)" alt={photo.alt} loading="lazy" decoding="async" draggable={false} className="orbit-photo-image w-full h-full object-cover" />
       </button>
     </motion.div>
   );
