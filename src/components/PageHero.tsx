@@ -1,9 +1,9 @@
 import { motion } from "framer-motion";
-import heroImage from "@/assets/meredith-gideon-021.jpg";
+import heroImage from "@/assets/engagement/0063-full.jpg";
 import { usePhotoLightbox, type Photo } from "@/components/PhotoLightbox";
 
 const photos: Photo[] = [
-  { src: heroImage, alt: "Meredith and Gideon smiling at each other on a garden bench" },
+  { src: heroImage, alt: "Black-and-white close-up of Gideon kissing Meredith on the cheek" },
 ];
 
 const PageHero = () => {
@@ -26,6 +26,8 @@ const PageHero = () => {
           <div className="polaroid-frame inline-block mb-14 md:mb-20">
             <img
               src={heroImage}
+              width={5375}
+              height={3583}
               alt={photos[0].alt}
               className="w-full h-auto object-cover"
               style={{ maxWidth: "min(80vh, 88vw, 1500px)" }}
