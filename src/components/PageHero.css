@@ -1,0 +1,31 @@
+.hotel-photo-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: clamp(6px, 1vw, 14px);
+  width: 100%;
+  max-width: 720px;
+}
+
+.hotel-photo-card {
+  min-width: 0;
+  padding: clamp(4px, .6vw, 8px);
+  padding-bottom: clamp(12px, 1.5vw, 22px);
+  background: hsl(var(--card));
+  box-shadow: 0 10px 24px hsl(var(--foreground) / .16);
+}
+
+.hotel-photo-section .hotel-photo-card .hotel-photo-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 3;
+  max-width: 100%;
+  max-height: none;
+  object-fit: cover;
+  object-position: 50% 50%;
+}
+
+.hotel-photo-section .hotel-photo-card:nth-child(3) .hotel-photo-image {
+  object-position: 40% 50%;
+}
