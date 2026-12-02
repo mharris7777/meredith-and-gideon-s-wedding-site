@@ -6,7 +6,7 @@
 .crossword-layout { display: grid; grid-template-columns: minmax(0, 650px) minmax(0, 1fr); gap: 40px; align-items: start; }
 .crossword-play { min-width: 0; }
 .crossword-selected { background: hsl(var(--card)); padding: 18px 20px; border-radius: 12px 12px 0 0; min-height: 94px; }
-.crossword-selected p { margin-top: 8px; font-family: 'Playfair Display', serif; font-size: 21px; }
+.crossword-selected p { margin-top: 8px; font-family: var(--font-editorial); font-size: 21px; }
 .crossword-board { border: 2px solid hsl(var(--foreground)); background: hsl(var(--foreground)); }
 .crossword-row { display: grid; }
 .crossword-cell, .crossword-black { position: relative; aspect-ratio: 1; min-width: 0; }

@@ -1,4 +1,12 @@
+@font-face {
+  font-family: "Lily Wang";
+  src: url("../assets/lily-wang-title.woff") format("woff");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
 .homepage-couple-name {
-  font-family: "Pinyon Script", cursive;
+  font-family: "Lily Wang", cursive;
   font-weight: 400;
 }
