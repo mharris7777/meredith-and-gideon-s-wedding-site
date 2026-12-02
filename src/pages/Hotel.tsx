@@ -4,7 +4,6 @@ import "./Hotel.css";
 import { motion } from "framer-motion";
 import Navigation from "@/components/Navigation";
 import PageHero from "@/components/PageHero";
-import { Link } from "react-router-dom";
 
 const Hotel = () => (
   <div className="min-h-screen wallpaper-page wallpaper-hotel hotel-page">
@@ -92,9 +91,9 @@ const Hotel = () => (
           <a href="tel:(201) 836-0600" className="btn-primary mb-4 mr-4">
             Call to Book: (201) 836-0600
           </a>
-          <Link to="/" className="btn-outline">
-            Back to Home
-          </Link>
+          <a href="https://book.passkey.com/event/51375930/owner/10758828/home?utm_campaign=302124129" target="_blank" rel="noopener noreferrer" className="btn-outline">
+            Book Online
+          </a>
         </div>
       </motion.div>
     </section>
