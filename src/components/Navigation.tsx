@@ -10,7 +10,7 @@ const links = [
 const Navigation = () => (
   <nav className="fixed top-0 left-0 right-0 z-50 px-6 py-3 gap-3 flex-wrap md:flex-nowrap md:px-12 md:py-4 flex items-center justify-between bg-background/90 backdrop-blur-[6px]">
     <Link to="/" className="text-sm md:text-base font-serif tracking-wide text-foreground">
-      Meredith & Gideon
+      MEREDITH & GIDEON
     </Link>
     <div className="flex items-center gap-3 sm:gap-4 md:gap-8">
       {links.map((link) => (
