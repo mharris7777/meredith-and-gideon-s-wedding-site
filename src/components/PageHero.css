@@ -25,7 +25,3 @@
   object-fit: cover;
   object-position: 50% 50%;
 }
-
-.hotel-photo-section .hotel-photo-card:nth-child(3) .hotel-photo-image {
-  object-position: 40% 50%;
-}
